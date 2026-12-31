@@ -112,3 +112,13 @@ streamlit run app.py
 - Display source page numbers along with answers.
 - Improve document retrieval and answer accuracy.
 - Support additional document formats.
+
+## Screenshots
+
+### Application Interface
+![App Interface](app-interface.png)
+
+### Question Answering
+![Question Answer Part 1](question-answer_part1.png)
+
+![Question Answer Part 2](question-answer_part2.png)
